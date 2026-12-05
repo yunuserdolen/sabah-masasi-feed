@@ -1,0 +1,43 @@
+{
+ "generated": "2026-12-05T20:33:00Z",
+ "shards": {
+  "2026-12-05": 1030,
+  "2026-12-04": 1218,
+  "2026-12-03": 1233,
+  "2026-11-29": 1028,
+  "2026-12-02": 1255,
+  "2026-12-01": 1266,
+  "2026-11-30": 1208,
+  "2026-11-28": 1058,
+  "2026-11-26": 1237,
+  "2026-11-27": 1207
+ },
+ "failing": [
+  {
+   "id": "guardian-world",
+   "lang": "en",
+   "ok": false,
+   "n": 0,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss"
+  },
+  {
+   "id": "mondediplo",
+   "lang": "fr",
+   "ok": false,
+   "n": 0,
+   "error": "404 Client Error: Not Found for url: https://www.monde-diplomatique.fr/recents.xml"
+  },
+  {
+   "id": "thenation",
+   "lang": "en",
+   "ok": false,
+   "n": 0,
+   "error": "403 Client Error: Forbidden for url: https://www.thenation.com/feed/?post_type=article"
+  }
+ ],
+ "empty": [
+  "gn-edam"
+ ],
+ "ok_count": 112,
+ "total": 115
+}
