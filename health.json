@@ -1,0 +1,50 @@
+{
+ "generated": "2026-12-19T17:11:50Z",
+ "shards": {
+  "2026-12-19": 937,
+  "2026-12-18": 1218,
+  "2026-12-17": 1273,
+  "2026-12-10": 1285,
+  "2026-12-11": 1266,
+  "2026-12-13": 1024,
+  "2026-12-16": 1333,
+  "2026-12-15": 1302,
+  "2026-12-14": 1235,
+  "2026-12-12": 1096
+ },
+ "failing": [
+  {
+   "id": "guardian-world",
+   "lang": "en",
+   "ok": false,
+   "n": 0,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss"
+  },
+  {
+   "id": "gn-lrb",
+   "lang": "en",
+   "ok": false,
+   "n": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Alrb.co.uk+when%3A3d&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+   "id": "mondediplo",
+   "lang": "fr",
+   "ok": false,
+   "n": 0,
+   "error": "404 Client Error: Not Found for url: https://www.monde-diplomatique.fr/recents.xml"
+  },
+  {
+   "id": "gn-surveillance",
+   "lang": "en",
+   "ok": false,
+   "n": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=surveillance+technology+government+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+  }
+ ],
+ "empty": [
+  "gn-equator"
+ ],
+ "ok_count": 111,
+ "total": 115
+}
